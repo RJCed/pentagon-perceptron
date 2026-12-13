@@ -348,8 +348,15 @@ numbers, dimensions, and label counts.
 Start Jupyter from the repository root so the imports resolve:
 
 ```bash
+pip install -r requirements.txt
 jupyter notebook
 ```
+
+`MLP_Handwritten_Digit_Classifier.ipynb` looks after itself in its first cell:
+it pip-installs whichever dependencies the kernel cannot import and, when
+`models/` and `utils/` are not on the machine, it fetches the repository from
+GitHub. Uploading only the `.ipynb` to Google Colab therefore works, and the
+notebook can be run from top to bottom anywhere.
 
 For a compact end-to-end run, open
 `MLP_Handwritten_Digit_Classifier.ipynb` at the repository root: it loads the
